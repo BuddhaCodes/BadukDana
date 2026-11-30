@@ -35,6 +35,7 @@
 
   <ItemGroup>
     <PackageReference Include="Avalonia.Android" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" VersionOverride="11.0.0" />
   </ItemGroup>
 
   <ItemGroup>
